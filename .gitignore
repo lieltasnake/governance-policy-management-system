@@ -1,0 +1,22 @@
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Uploaded documents
+backend/storage/documents/*
+!backend/storage/documents/.gitkeep
+
+# Temporary local admin utility
+backend/scripts/reset-admin-password.ts
